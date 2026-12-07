@@ -1,0 +1,18 @@
+name: Verify public ledger
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 verify.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-ledger
+          path: public/
+          if-no-files-found: error
