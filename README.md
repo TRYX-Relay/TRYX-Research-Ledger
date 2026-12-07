@@ -11,4 +11,8 @@
 
 [Private research · GitHub sign-in](https://github.com/TRYX-Relay/TRYX-MATHIC/blob/main/YANG_MILLS.md) · [Full archive · team sign-in](https://tryx-master-ledger.netlify.app/)
 
-Edit the public catalog in [papers.json](papers.json). Run `python3 build.py` to render the static site. The build checks the four required collections and restricts the output directory to the reading page and public catalog.
+Edit the public catalog in [papers.json](papers.json). Run `python3 build.py` to render the static site. The build checks the four required collections and restricts the output directory to the reading page, public catalog and catalog reader.
+
+[Current machine-readable catalog](papers.json) · [Team-only Netlify mirror](https://tryx-research-ledger.netlify.app/)
+
+The Netlify reader refreshes the four publication entries from the public GitHub catalog on each visit. If the catalog is unavailable or incomplete, the page labels and retains its deployed snapshot. Private working records are retrieved through the signed-in master ledger.
