@@ -35,3 +35,12 @@ if template.count("{{papers}}") != 1:
 (output / "papers.json").write_text(json.dumps(PAPERS, indent=2) + "\n")
 
 (output / "catalog.js").write_bytes((ROOT / "catalog.js").read_bytes())
+
+# The production host serves a private register alongside the public paper index.
+# Refuse a hosted build that would publish navigation without that page.
+import os
+if os.environ.get("NETLIFY") == "true":
+    private_page = os.environ.get("TRYX_TEAM_ARCHIVE_PAGE")
+    if not private_page:
+        raise SystemExit("Team deployment requires the rendered private GitHub archive page.")
+    (output / "archive.html").write_bytes(Path(private_page).read_bytes())

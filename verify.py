@@ -22,12 +22,9 @@ class Anchors(HTMLParser):
 page = Anchors()
 page.feed((root / 'public/index.html').read_text())
 fallback = (root / 'README.md').read_text()
-archive_routes = {'/', '/register.html', '/yang-mills.html', '/pnp.html', '/collatz.html',
-                  '/navier-stokes.html', '/riemann.html', '/axioms', '/y-zipper-delta'}
-for path in archive_routes:
-    url = 'https://tryx-master-ledger.netlify.app' + path
-    if url not in page.urls or url not in fallback:
-        raise ValueError('Missing historical collection: ' + url)
+archive = 'https://tryx-research-ledger.netlify.app/archive.html'
+if archive not in page.urls or archive not in fallback:
+    raise ValueError('Missing protected archive route')
 
 for entry in PAPERS:
     for label, url in links(entry):

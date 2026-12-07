@@ -9,16 +9,10 @@
 | [Snowman Conjecture](https://github.com/TRYX-Relay/TRYX-Collatz-Mathic/blob/main/Collatz_Snowman_Conjecture_Paper.pdf) | [Mathic](https://github.com/TRYX-Relay/TRYX-Collatz-Mathic/blob/main/Collatz_MATHIC.html) | [Lean](https://github.com/TRYX-Relay/TRYX-Collatz-Mathic/blob/main/Lean/TryxProof.lean) | [Record](https://github.com/TRYX-Relay/TRYX-Collatz-Mathic/blob/main/publications/collatz-paper/publication-9.24/verification-evidence.json) | [Repository](https://github.com/TRYX-Relay/TRYX-Collatz-Mathic) |
 | [Prime Crease](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic/blob/main/paper/PAPER.pdf) | [Mathic](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic/blob/main/mathic/MATHIC_READER.pdf) | [Lean](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic/blob/main/lean/PrimeCrease.lean) | [Record](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic/blob/main/LEAN_VERIFICATION_CURRENT.md) | [Repository](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic) |
 
-[Private research · GitHub sign-in](https://github.com/TRYX-Relay/TRYX-MATHIC/blob/main/YANG_MILLS.md) · [Full archive · team sign-in](https://tryx-master-ledger.netlify.app/)
+[Private research · GitHub sign-in](https://github.com/TRYX-Relay/TRYX-MATHIC/blob/main/YANG_MILLS.md) · [Search the research archive · team sign-in](https://tryx-research-ledger.netlify.app/archive.html)
 
 Edit the public catalog in [papers.json](papers.json). Run `python3 build.py` to render the static site. The build checks the four required collections and restricts the output directory to the reading page, public catalog and catalog reader.
 
 [Current machine-readable catalog](papers.json) · [Team-only Netlify mirror](https://tryx-research-ledger.netlify.app/)
 
-The Netlify reader refreshes the four publication entries from the public GitHub catalog on each visit. If the catalog is unavailable or incomplete, the page labels and retains its deployed snapshot. Private working records are retrieved through the signed-in master ledger.
-
-## Historical ledger · team sign-in
-
-To include archived and delisted records, open the register and change Listing from “Listed” to “All retained — archive”.
-
-[ENIAD + TRYX](https://tryx-master-ledger.netlify.app/) · [Search the register](https://tryx-master-ledger.netlify.app/register.html) · [Yang–Mills](https://tryx-master-ledger.netlify.app/yang-mills.html) · [P = NP](https://tryx-master-ledger.netlify.app/pnp.html) · [Collatz](https://tryx-master-ledger.netlify.app/collatz.html) · [Navier–Stokes](https://tryx-master-ledger.netlify.app/navier-stokes.html) · [Riemann](https://tryx-master-ledger.netlify.app/riemann.html) · [Axioms](https://tryx-master-ledger.netlify.app/axioms) · [Y-zipper](https://tryx-master-ledger.netlify.app/y-zipper-delta)
+The Netlify reader refreshes the four publication entries from the public GitHub catalog on each visit. If the catalog is unavailable or incomplete, the page labels and retains its deployed snapshot. The team register presents the GitHub archive with delisted entries excluded at record level.
