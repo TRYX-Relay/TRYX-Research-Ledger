@@ -26,10 +26,12 @@ for paper in PAPERS:
     rows.append(f'<article><p>{escape(paper["subject"])}</p><h2>{escape(paper["title"])}</h2><nav>{anchors}</nav></article>')
 output = ROOT / "public"
 output.mkdir(exist_ok=True)
-if set(p.name for p in output.iterdir()) - {"index.html", "papers.json"}:
+if set(p.name for p in output.iterdir()) - {"index.html", "papers.json", "catalog.js"}:
     raise ValueError("Unexpected publish files")
 template = (ROOT / "template.html").read_text()
 if template.count("{{papers}}") != 1:
     raise ValueError("Missing paper list")
 (output / "index.html").write_text(template.replace("{{papers}}", "\n".join(rows)))
 (output / "papers.json").write_text(json.dumps(PAPERS, indent=2) + "\n")
+
+(output / "catalog.js").write_bytes((ROOT / "catalog.js").read_bytes())
