@@ -10,7 +10,13 @@ async function refreshCatalog() {
     const response = await fetch('https://raw.githubusercontent.com/TRYX-Relay/TRYX-Research-Ledger/main/papers.json?schema=2',
       {cache: 'no-cache', credentials: 'omit', signal: controller.signal});
     if (!response.ok) throw new Error('Catalog request failed');
-    const entries = await response.json();
+    let entries = await response.json();
+    if (Array.isArray(entries) && entries.some(row => !row.lean || !row.verification)) {
+      const current = await fetch('https://api.github.com/repos/TRYX-Relay/TRYX-Research-Ledger/contents/papers.json?ref=main',
+        {headers: {Accept: 'application/vnd.github.raw+json'}, credentials: 'omit', signal: controller.signal});
+      if (!current.ok) throw new Error('Current edition unavailable');
+      entries = await current.json();
+    }
     if (!Array.isArray(entries) || entries.length !== repositories.size)
       throw new Error('Incomplete catalog');
     const papers = document.createDocumentFragment();
