@@ -7,7 +7,7 @@ async function refreshCatalog() {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 7000);
   try {
-    const response = await fetch('https://raw.githubusercontent.com/TRYX-Relay/TRYX-Research-Ledger/main/papers.json',
+    const response = await fetch('https://raw.githubusercontent.com/TRYX-Relay/TRYX-Research-Ledger/main/papers.json?schema=2',
       {cache: 'no-cache', credentials: 'omit', signal: controller.signal});
     if (!response.ok) throw new Error('Catalog request failed');
     const entries = await response.json();
