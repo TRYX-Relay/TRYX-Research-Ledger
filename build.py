@@ -12,7 +12,7 @@ if len(PAPERS) != len(EXPECTED) or {p["repo"] for p in PAPERS} != EXPECTED:
 
 def links(p):
     repo = "https://github.com/TRYX-Relay/" + p["repo"]
-    for label, key in (("Paper PDF", "paper"), ("Mathic", "mathic")):
+    for label, key in (("Paper PDF", "paper"), ("Mathic", "mathic"), ("Lean", "lean"), ("Verification record", "verification")):
         path = p[key]
         if not path or ":" in path or ".." in path or path.startswith("/"):
             raise ValueError("Invalid publication path")

@@ -25,7 +25,7 @@ async function refreshCatalog() {
       const nav = document.createElement('nav');
       subject.textContent = entry.subject;
       title.textContent = entry.title;
-      for (const [label, path] of [['Paper PDF', entry.paper], ['Mathic', entry.mathic], ['Source and verification', null]]) {
+      for (const [label, path] of [['Paper PDF', entry.paper], ['Mathic', entry.mathic], ['Lean', entry.lean], ['Verification record', entry.verification], ['Source and verification', null]]) {
         if (label !== 'Source and verification' && (typeof path !== 'string' ||
             !/^[A-Za-z0-9_. /-]+$/.test(path) || path.startsWith('/') ||
             path.split('/').some(part => !part || part === '.' || part === '..')))

@@ -1,6 +1,38 @@
 [
- {"subject":"Computational complexity","title":"Problem No Problem","repo":"TRYX-PNP-MATHIC","paper":"publications/pnp-mathic/editions/20260918T220300Z/Problem_No_Problem_Paginated.pdf","mathic":"charts/pnp/TRYX.PNP.LOCAL.CLOSURE.MATHIC.SCORE.LYRIC.SUCCESSOR.260905.LOCKED.html"},
- {"subject":"Fluid dynamics","title":"Navier–Stokes: A Nonexplosive Alternative","repo":"TRYX-Navier-Stokes-Mathic","paper":"publications/ns-anea/locked-1_1/NS_ANEA_LOCKED.pdf","mathic":"review/Mathic/Navier_Stokes_Mathic_v7_2.PAPER_SYNC.LOCKED.md"},
- {"subject":"Number theory · Collatz","title":"Snowman Conjecture","repo":"TRYX-Collatz-Mathic","paper":"Collatz_Snowman_Conjecture_Paper.pdf","mathic":"Collatz_MATHIC.html"},
- {"subject":"Number theory · Riemann","title":"Prime Crease","repo":"TRYX-Riemann-Mathic","paper":"paper/PAPER.pdf","mathic":"mathic/MATHIC_READER.pdf"}
+  {
+    "subject": "Computational complexity",
+    "title": "Problem No Problem",
+    "repo": "TRYX-PNP-MATHIC",
+    "paper": "publications/pnp-mathic/editions/20260918T220300Z/Problem_No_Problem_Paginated.pdf",
+    "mathic": "charts/pnp/TRYX.PNP.LOCAL.CLOSURE.MATHIC.SCORE.LYRIC.SUCCESSOR.260905.LOCKED.html",
+    "lean": "verification/tryx-lean/README.md",
+    "verification": "submission/VERIFICATION.md"
+  },
+  {
+    "subject": "Fluid dynamics",
+    "title": "Navier–Stokes: A Nonexplosive Alternative",
+    "repo": "TRYX-Navier-Stokes-Mathic",
+    "paper": "publications/ns-anea/locked-1_1/NS_ANEA_LOCKED.pdf",
+    "mathic": "review/Mathic/Navier_Stokes_Mathic_v7_2.PAPER_SYNC.LOCKED.md",
+    "lean": "verification/ns-mathic-v72/NavierStokesMathicV72.lean",
+    "verification": "review/TRYX.NS.MATHIC.V7_2.LEAN.KERNEL.RECEIPT.260913.md"
+  },
+  {
+    "subject": "Number theory · Collatz",
+    "title": "Snowman Conjecture",
+    "repo": "TRYX-Collatz-Mathic",
+    "paper": "Collatz_Snowman_Conjecture_Paper.pdf",
+    "mathic": "Collatz_MATHIC.html",
+    "lean": "Lean/TryxProof.lean",
+    "verification": "publications/collatz-paper/publication-9.24/verification-evidence.json"
+  },
+  {
+    "subject": "Number theory · Riemann",
+    "title": "Prime Crease",
+    "repo": "TRYX-Riemann-Mathic",
+    "paper": "paper/PAPER.pdf",
+    "mathic": "mathic/MATHIC_READER.pdf",
+    "lean": "lean/PrimeCrease.lean",
+    "verification": "LEAN_VERIFICATION_CURRENT.md"
+  }
 ]
