@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 PAPERS = json.loads((ROOT / "papers.json").read_text())
-EXPECTED = {"TRYX-PNP-MATHIC", "TRYX-Navier-Stokes-Mathic", "TRYX-Collatz-Mathic", "TRYX-Riemann-Mathic"}
+EXPECTED = {"TRYX-PNP-MATHIC", "TRYX-Navier-Stokes-Mathic", "TRYX-Collatz-Mathic", "TRYX-Riemann-Mathic", "TRYX-Research-Ledger"}
 if len(PAPERS) != len(EXPECTED) or {p["repo"] for p in PAPERS} != EXPECTED:
     raise ValueError("Incomplete public paper catalog")
 
@@ -17,7 +17,7 @@ def links(p):
         if not path or ":" in path or ".." in path or path.startswith("/"):
             raise ValueError("Invalid publication path")
         yield label, repo + "/blob/main/" + path
-    yield "Source and verification", repo
+    yield "Source and verification", repo + ("/tree/main/one-tension" if p["repo"] == "TRYX-Research-Ledger" else "")
 
 
 rows = []

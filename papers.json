@@ -34,5 +34,14 @@
     "mathic": "mathic/MATHIC_READER.pdf",
     "lean": "lean/PrimeCrease.lean",
     "verification": "LEAN_VERIFICATION_CURRENT.md"
+  },
+  {
+    "subject": "Mathematical physics · Yang–Mills",
+    "title": "One Tension",
+    "repo": "TRYX-Research-Ledger",
+    "paper": "one-tension/One_Tension.pdf",
+    "mathic": "one-tension/TRYX_Yang_Mills_Mathic_v1_5.md",
+    "lean": "one-tension/TRYX_Yang_Mills_v1_5.lean",
+    "verification": "one-tension/TRYX_Yang_Mills_Receipt_v1_5.json"
   }
 ]

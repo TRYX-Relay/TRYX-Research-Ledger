@@ -2,7 +2,7 @@
 
 async function refreshCatalog() {
   const repositories = new Set(['TRYX-PNP-MATHIC', 'TRYX-Collatz-Mathic',
-    'TRYX-Navier-Stokes-Mathic', 'TRYX-Riemann-Mathic']);
+    'TRYX-Navier-Stokes-Mathic', 'TRYX-Riemann-Mathic', 'TRYX-Research-Ledger']);
   const status = document.getElementById('catalog-status');
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 7000);
@@ -37,7 +37,7 @@ async function refreshCatalog() {
             path.split('/').some(part => !part || part === '.' || part === '..')))
           throw new Error('Invalid publication path');
         const anchor = document.createElement('a');
-        anchor.href = path === null ? repo : repo + '/blob/main/' + path;
+        anchor.href = path === null ? repo + (entry.repo === 'TRYX-Research-Ledger' ? '/tree/main/one-tension' : '') : repo + '/blob/main/' + path;
         anchor.textContent = label;
         nav.append(anchor);
       }
