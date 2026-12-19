@@ -18,7 +18,7 @@ def links(p):
             raise ValueError("Invalid publication path")
         yield label, repo + "/blob/main/" + path
     if p["repo"] == "TRYX-Research-Ledger":
-        yield "Download YM6b 2.15", repo + "/raw/refs/heads/main/extended-duration-fields/YM6b_2_15.html"
+        yield "Download YM6b 2.15", repo + "/raw/refs/heads/main/extended-duration-fields/YM6b_2_15_Preprint_v2.html"
         yield "Source and verification", repo + "/tree/main/extended-duration-fields"
     else:
         yield "Source and verification", repo

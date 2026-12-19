@@ -41,7 +41,7 @@ async function refreshCatalog() {
         anchor.textContent = label;
         if (path === null && entry.repo === 'TRYX-Research-Ledger') {
           const tool = document.createElement('a');
-          tool.href = repo + '/raw/refs/heads/main/extended-duration-fields/YM6b_2_15.html';
+          tool.href = repo + '/raw/refs/heads/main/extended-duration-fields/YM6b_2_15_Preprint_v2.html';
           tool.textContent = 'Download YM6b 2.15';
           nav.append(tool);
         }

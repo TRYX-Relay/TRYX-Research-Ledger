@@ -39,8 +39,8 @@
     "subject": "Mathematical physics · Yang–Mills",
     "title": "Extended Duration Fields",
     "repo": "TRYX-Research-Ledger",
-    "paper": "extended-duration-fields/Extended_Duration_Fields_Preprint_v1.pdf",
-    "mathic": "extended-duration-fields/One_Tension_v1_9/One_Tension_Mathic_v1_9.md",
+    "paper": "extended-duration-fields/Extended_Duration_Fields_Preprint_v2.pdf",
+    "mathic": "extended-duration-fields/One_Tension_v1_9/One_Tension_Reader_v2.md",
     "lean": "extended-duration-fields/One_Tension_v1_9/One_Tension_v1_9.lean",
     "verification": "extended-duration-fields/One_Tension_v1_9/One_Tension_Receipt_v1_9.json"
   }
