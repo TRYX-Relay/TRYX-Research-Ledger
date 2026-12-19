@@ -26,6 +26,7 @@ async function refreshCatalog() {
         throw new Error('Unexpected paper');
       const repo = 'https://github.com/TRYX-Relay/' + entry.repo;
       const article = document.createElement('article');
+      if (entry.repo === 'TRYX-Research-Ledger') article.id = 'ym';
       const subject = document.createElement('p');
       const title = document.createElement('h2');
       const nav = document.createElement('nav');

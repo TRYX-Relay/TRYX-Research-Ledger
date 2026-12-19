@@ -27,7 +27,8 @@ def links(p):
 rows = []
 for paper in PAPERS:
     anchors = " ".join(f'<a href="{escape(url)}">{label}</a>' for label, url in links(paper))
-    rows.append(f'<article><p>{escape(paper["subject"])}</p><h2>{escape(paper["title"])}</h2><nav>{anchors}</nav></article>')
+    anchor = ' id="ym"' if paper["repo"] == "TRYX-Research-Ledger" else ""
+    rows.append(f'<article{anchor}><p>{escape(paper["subject"])}</p><h2>{escape(paper["title"])}</h2><nav>{anchors}</nav></article>')
 output = ROOT / "public"
 output.mkdir(exist_ok=True)
 if set(p.name for p in output.iterdir()) - {"index.html", "papers.json", "catalog.js"}:
