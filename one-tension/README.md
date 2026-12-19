@@ -1,5 +1,7 @@
 # One Tension
 
+Earlier edition. See [Extended Duration Fields](../extended-duration-fields/) for the current preprint, MATHIC v1.9 and YM6b.
+
 **Recursive Field Persistence and the Geometry of the Mass Gap**  
 Virgil Lee Gattenby · TRYX / ENIAD · Yang–Mills Mathic v1.5 · 18 December 2026
 

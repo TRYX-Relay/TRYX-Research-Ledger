@@ -17,7 +17,7 @@ def links(p):
         if not path or ":" in path or ".." in path or path.startswith("/"):
             raise ValueError("Invalid publication path")
         yield label, repo + "/blob/main/" + path
-    yield "Source and verification", repo + ("/tree/main/one-tension" if p["repo"] == "TRYX-Research-Ledger" else "")
+    yield "Source and verification", repo + ("/tree/main/extended-duration-fields" if p["repo"] == "TRYX-Research-Ledger" else "")
 
 
 rows = []

@@ -1,0 +1,822 @@
+{
+  "adversarial": {
+    "independent_unit_gaps": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "periodic": {
+      "b": "1/48",
+      "deleted_cross_term_rejected": true,
+      "faces": 192,
+      "floor": "4/769",
+      "kinetic": "1/192",
+      "links": 192,
+      "magnetic": "767/192",
+      "norm_squared": "769/768",
+      "optimized": "sqrt(4+1/48)-2",
+      "t": "1/192",
+      "vertices": 64
+    },
+    "scope": "Finite SU(2) controls in fundamental-link units. Analytic inputs are listed in the score.",
+    "two_square_bound": "7/2"
+  },
+  "canonical_score": "One_Tension_Mathic_v1_8.md",
+  "execution": [
+    {
+      "cues": [
+        "N01",
+        "N11"
+      ],
+      "lean": [],
+      "output": "finite_coupling",
+      "return": {
+        "A": "finite_coupling",
+        "P": "T1",
+        "V": "V0",
+        "next_V": "V1",
+        "parent_match": true,
+        "retained": [
+          "T1"
+        ]
+      },
+      "role": "V",
+      "scope": "Matched occupied and empty preparations",
+      "stage": "T1",
+      "status": "PASS",
+      "title": "Freeze preparation"
+    },
+    {
+      "cues": [
+        "N02",
+        "M02"
+      ],
+      "lean": [
+        "YM15.recover",
+        "YM15.zipper"
+      ],
+      "output": "ordered_folds",
+      "return": {
+        "A": "ordered_folds",
+        "P": "T2",
+        "V": "V1",
+        "next_V": "V2",
+        "parent_match": true,
+        "retained": [
+          "T1",
+          "T2"
+        ]
+      },
+      "role": "P",
+      "scope": "Address inversion and ordered composition",
+      "stage": "T2",
+      "status": "PASS",
+      "title": "Recover the loop"
+    },
+    {
+      "cues": [
+        "M01",
+        "M03",
+        "N09",
+        "N03",
+        "N10",
+        "M04",
+        "N12"
+      ],
+      "lean": [
+        "YM15.signedEdge",
+        "YM15.shift",
+        "YM15.formShift",
+        "YM15.shiftFloor",
+        "YM15.gapInterval",
+        "OneTension.seam",
+        "OneTension.relocate",
+        "OneTension.electric",
+        "OneTension.actualShift",
+        "OneTension.actualFloor",
+        "OneTension.boundaryControl",
+        "OneTension.Analytic.identify",
+        "OneTension.Analytic.oneSquare",
+        "OneTension.Analytic.edgeCut",
+        "OneTension.Analytic.tailSum",
+        "OneTension.Analytic.cutForm",
+        "OneTension.Analytic.formFloor",
+        "OneTension.Analytic.positiveMass",
+        "OneTension.Analytic.spectralSpacing",
+        "OneTension.Analytic.trialExists",
+        "OneTension.Analytic.lowerZero",
+        "OneTension.Analytic.levelBounded",
+        "OneTension.Analytic.transfer",
+        "OneTension.Analytic.levelSpacing",
+        "OneTension.Analytic.firstGap"
+      ],
+      "output": "spectral",
+      "return": {
+        "A": "spectral",
+        "P": "T3",
+        "V": "V2",
+        "next_V": "V3",
+        "parent_match": true,
+        "retained": [
+          "T1",
+          "T2",
+          "T3"
+        ]
+      },
+      "role": "A",
+      "scope": "Signed finite shifts, complex sequences and one-square variational levels",
+      "stage": "T3",
+      "status": "PASS",
+      "title": "Shift the signed form"
+    },
+    {
+      "cues": [
+        "N04",
+        "N05",
+        "I04",
+        "I05"
+      ],
+      "lean": [
+        "YM15.matchedLag"
+      ],
+      "output": "spacetime",
+      "return": {
+        "A": "spacetime",
+        "P": "T4",
+        "V": "V3",
+        "next_V": "V4",
+        "parent_match": true,
+        "retained": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ]
+      },
+      "role": "V",
+      "scope": "Scalar comparison and matched tick arithmetic",
+      "stage": "T4",
+      "status": "PASS",
+      "title": "Hold the physical lag"
+    },
+    {
+      "cues": [
+        "I01",
+        "I02",
+        "D01",
+        "D02",
+        "D04-L",
+        "D05-L",
+        "D06-L"
+      ],
+      "lean": [
+        "YM15.signedBalance",
+        "YM15.transportBand"
+      ],
+      "output": "lyrics",
+      "return": {
+        "A": "lyrics",
+        "P": "T5",
+        "V": "V4",
+        "next_V": "V5",
+        "parent_match": true,
+        "retained": [
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5"
+        ]
+      },
+      "role": "P",
+      "scope": "Shell, cancellation and band examples",
+      "stage": "T5",
+      "status": "PASS",
+      "title": "Calibrate the witnesses"
+    },
+    {
+      "cues": [
+        "I03",
+        "D03",
+        "I06",
+        "I07"
+      ],
+      "lean": [],
+      "output": "short_distance",
+      "return": {
+        "A": "short_distance",
+        "P": "T6",
+        "V": "V5",
+        "next_V": "V6",
+        "parent_match": true,
+        "retained": [
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6"
+        ]
+      },
+      "role": "A",
+      "scope": "Ward, prism, Wick and composition controls",
+      "stage": "T6",
+      "status": "PASS",
+      "title": "Compare short distances"
+    },
+    {
+      "cues": [
+        "N07"
+      ],
+      "lean": [],
+      "output": "finite_coverage",
+      "return": {
+        "A": "finite_coverage",
+        "P": "T7",
+        "V": "V6",
+        "next_V": "V7",
+        "parent_match": true,
+        "retained": [
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6",
+          "T7"
+        ]
+      },
+      "role": "V",
+      "scope": "Finite rank and center checks",
+      "stage": "T7",
+      "status": "PASS",
+      "title": "Address the group"
+    },
+    {
+      "cues": [
+        "N06"
+      ],
+      "lean": [],
+      "output": "pizza",
+      "return": {
+        "A": "pizza",
+        "P": "T8",
+        "V": "V7",
+        "next_V": "V8",
+        "parent_match": true,
+        "retained": [
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6",
+          "T7",
+          "T8"
+        ]
+      },
+      "role": "P",
+      "scope": "Quotient and weighted variance examples",
+      "stage": "T8",
+      "status": "PASS",
+      "title": "Test descent"
+    },
+    {
+      "cues": [
+        "N08"
+      ],
+      "lean": [
+        "YM15.independentFloor",
+        "YM15.twoSquares",
+        "YM15.trialArithmetic",
+        "YM15.periodicTrial"
+      ],
+      "output": "adversarial",
+      "return": {
+        "A": "adversarial",
+        "P": "T9",
+        "V": "V8",
+        "next_V": "V9",
+        "parent_match": true,
+        "retained": [
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6",
+          "T7",
+          "T8",
+          "T9"
+        ]
+      },
+      "role": "A",
+      "scope": "Three finite controls and return to the recorded input",
+      "stage": "T9",
+      "status": "PASS",
+      "title": "Challenge the floor"
+    }
+  ],
+  "finite_coupling": {
+    "rejected": {
+      "changed fold": "fold replay mismatch",
+      "equal-valued replacement": "native event or orientation mismatch",
+      "missing empty": "missing empty receipt",
+      "missing receiver": "missing receiver receipt",
+      "override": "native paired receipt required; operator override rejected"
+    },
+    "valid": {
+      "core": {
+        "empty_event": "ZX/empty-1",
+        "event": "ZX/occupied-1",
+        "native_zipper": {
+          "empty_origin": "ZX/empty-1",
+          "joined_ratio": "1",
+          "ordinal_offsets": [
+            -3,
+            -2,
+            -1,
+            0
+          ],
+          "step_ratios": [
+            "4",
+            "1/2",
+            "1/2"
+          ],
+          "zx_origin": "ZX/occupied-1"
+        },
+        "path": [
+          "1",
+          "4",
+          "2",
+          "1"
+        ],
+        "status": "VERIFIED"
+      },
+      "criterion": "finite declared center coupling at 40/A/1",
+      "readings": {
+        "empty": {
+          "event": "ZX/empty-1",
+          "expected": -0.031942186142915,
+          "gauge_rotated": -0.03194218614291457,
+          "measured": -0.03194218614291447,
+          "passed": true
+        },
+        "receiver": {
+          "event": "ZX/occupied-1",
+          "expected": 0.031942186142915,
+          "gauge_rotated": 0.03194218614291457,
+          "measured": 0.03194218614291447,
+          "passed": true
+        }
+      },
+      "verdict": "PASS"
+    }
+  },
+  "finite_coverage": {
+    "anchored_classes": 195,
+    "center_cases": 169,
+    "directional_counts": [
+      4151,
+      4746,
+      4751,
+      4755
+    ],
+    "pairs": 7360,
+    "rejected": 407
+  },
+  "lean_rerun": false,
+  "lyrics": {
+    "D04_squared_sum_difference": [
+      0,
+      100
+    ],
+    "D05_D06_lower_value_upper": [
+      "3",
+      "19/4",
+      "6"
+    ],
+    "ids": [
+      "N01",
+      "N02",
+      "N03",
+      "N04",
+      "N05",
+      "N06",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "I01",
+      "I02",
+      "I03",
+      "I04",
+      "I05",
+      "I06",
+      "I07",
+      "D01",
+      "D02",
+      "D03",
+      "D04-L",
+      "D05-L",
+      "D06-L"
+    ],
+    "normalized_D02": "63/64",
+    "scope": "Finite examples. Formula references are included for reading."
+  },
+  "ordered_folds": 5461,
+  "parent": "YM-N-1.7",
+  "pizza": {
+    "edge_descent": {
+      "families": {
+        "A": {
+          "blocked": 4140,
+          "charge_pairs": 6251,
+          "descend": 2111,
+          "forms": 51,
+          "shared_only_false_accepts": 658
+        },
+        "B": {
+          "blocked": 45,
+          "charge_pairs": 120,
+          "descend": 75,
+          "forms": 30,
+          "shared_only_false_accepts": 15
+        },
+        "C": {
+          "blocked": 42,
+          "charge_pairs": 112,
+          "descend": 70,
+          "forms": 28,
+          "shared_only_false_accepts": 14
+        },
+        "D": {
+          "blocked": 519,
+          "charge_pairs": 848,
+          "descend": 329,
+          "forms": 53,
+          "shared_only_false_accepts": 147
+        },
+        "E": {
+          "blocked": 11,
+          "charge_pairs": 27,
+          "descend": 16,
+          "forms": 5,
+          "shared_only_false_accepts": 3
+        },
+        "F": {
+          "blocked": 0,
+          "charge_pairs": 1,
+          "descend": 1,
+          "forms": 1,
+          "shared_only_false_accepts": 0
+        },
+        "G": {
+          "blocked": 0,
+          "charge_pairs": 1,
+          "descend": 1,
+          "forms": 1,
+          "shared_only_false_accepts": 0
+        }
+      },
+      "total": {
+        "blocked": 4757,
+        "charge_pairs": 7360,
+        "descend": 2603,
+        "forms": 169,
+        "shared_only_false_accepts": 837
+      }
+    },
+    "scope": "finite graph algebra. No continuum lower bound computed",
+    "weighted_variance_cases": 1372
+  },
+  "repair_checks": {
+    "T1_max_absolute_delta": 4.0245584642661925e-16,
+    "T1_mutations_rejected": [
+      "measurement",
+      "target"
+    ],
+    "T1_normal_reference_samples": 6,
+    "T1_vault_tolerance": 1e-14,
+    "exact_floor_equality": "PASS",
+    "gap_endpoint": "r-q",
+    "injected_faults_rejected": [
+      "form",
+      "bracket"
+    ],
+    "rejected_intervals": [
+      "upper endpoint only",
+      "touching",
+      "reversed ground",
+      "reversed first"
+    ]
+  },
+  "scope": "Confinement is outside the six Q1 acceptance headings. PASS concerns executed controls. See section 6 for separate campaign judgments.",
+  "score_cues": [
+    "N01",
+    "N11",
+    "N02",
+    "M02",
+    "M01",
+    "M03",
+    "N09",
+    "N03",
+    "N10",
+    "M04",
+    "N12",
+    "N04",
+    "N05",
+    "I04",
+    "I05",
+    "I01",
+    "I02",
+    "D01",
+    "D02",
+    "D04-L",
+    "D05-L",
+    "D06-L",
+    "I03",
+    "D03",
+    "I06",
+    "I07",
+    "N07",
+    "N06",
+    "N08"
+  ],
+  "short_distance": {
+    "bilocal_polynomial_controls": 625,
+    "compact_prism": {
+      "analytic_radius": "1/112",
+      "faces": 21,
+      "leading_normalized_ratio_over_k4": "77819042436536823504841914568477/9318249195598904855593479612807375",
+      "orders_and_leading_coefficients": [
+        [
+          6,
+          "60438323/2513972190412800"
+        ],
+        [
+          10,
+          "77819042436536823504841914568477/99225283787481250268252274534116150476800000"
+        ]
+      ],
+      "positive_test_k": "1/1000000000000000000000000",
+      "prism": [
+        1,
+        1,
+        4
+      ],
+      "separations_in_lattice_units": [
+        2,
+        4
+      ],
+      "test_ratio_divided_by_k4": [
+        "0.008351251485",
+        "0.008351251486"
+      ],
+      "weak_coupling_limit_ratio": [
+        "0.160743745032",
+        "0.160743745033"
+      ]
+    },
+    "matched_midpoint_controls": 12,
+    "scope": "finite SU(2) prism and comparison formulas only",
+    "ward_incidence_pairs": 84,
+    "weak_limit_trace": {
+      "C2": [
+        "0.0056385157661",
+        "0.0056385157663"
+      ],
+      "C4": [
+        "0.0000030433444205",
+        "0.0000030433444243"
+      ],
+      "ratio": [
+        "0.13817398123",
+        "0.13817398141"
+      ]
+    },
+    "wick_pair_counts": [
+      2,
+      8,
+      24,
+      1728
+    ]
+  },
+  "spacetime": {
+    "analytic_gap": "log(p_min)",
+    "dropped_two_particle_path_commutator": -1,
+    "dyadic_folds": 1023,
+    "exact_CCR_cases": 4608,
+    "example_label_prime": 2,
+    "full_commutator": 1,
+    "packet_difference_lower_bound": "3/16",
+    "quadrature": [
+      {
+        "C1": 0.5,
+        "C2": 0.25,
+        "D": 0.25,
+        "mesh": "1/1",
+        "nodes": 1,
+        "norm2_before_normalizing": "1"
+      },
+      {
+        "C1": 0.4628011579022254,
+        "C2": 0.21501523659153673,
+        "D": 0.2477859213106887,
+        "mesh": "1/2",
+        "nodes": 27,
+        "norm2_before_normalizing": "27/64"
+      },
+      {
+        "C1": 0.45751354935346933,
+        "C2": 0.2102340958758933,
+        "D": 0.24727945347757602,
+        "mesh": "1/4",
+        "nodes": 343,
+        "norm2_before_normalizing": "1331/4096"
+      },
+      {
+        "C1": 0.456458964362018,
+        "C2": 0.2092793872131755,
+        "D": 0.2471795771488425,
+        "mesh": "1/8",
+        "nodes": 3375,
+        "norm2_before_normalizing": "79507/262144"
+      },
+      {
+        "C1": 0.4562126057050636,
+        "C2": 0.20905570555497818,
+        "D": 0.24715690015008543,
+        "mesh": "1/16",
+        "nodes": 29791,
+        "norm2_before_normalizing": "5000211/16777216"
+      },
+      {
+        "C1": 0.4561521099788815,
+        "C2": 0.20900072670431524,
+        "D": 0.24715138327456626,
+        "mesh": "1/32",
+        "nodes": 250047,
+        "norm2_before_normalizing": "318611987/1073741824"
+      },
+      {
+        "C1": 0.45613705464482046,
+        "C2": 0.20898704092327508,
+        "D": 0.24715001372154538,
+        "mesh": "1/64",
+        "nodes": 2048383,
+        "norm2_before_normalizing": "20368783891/68719476736"
+      }
+    ],
+    "scope": "SC106-108 comparison field on R^1,3, free scalar Fock",
+    "shell_boosts": 343
+  },
+  "spectral": {
+    "controls": {
+      "coupling_change_detected": true,
+      "omitted_nonzero_remainders_detected": 7440,
+      "seam_deletion_detected": true,
+      "signed_shifts": 7488
+    },
+    "enclosures": [
+      {
+        "a": "1",
+        "first": [
+          "6.79261074245",
+          "6.79261074248"
+        ],
+        "g": "2/5",
+        "gap": [
+          "3.89784157471",
+          "3.89784157477"
+        ],
+        "ground": [
+          "2.89476916771",
+          "2.89476916774"
+        ],
+        "one_tension_floor": "6/25",
+        "retained_modes": [
+          45,
+          45
+        ]
+      },
+      {
+        "a": "1",
+        "first": [
+          "6.94860611542",
+          "6.94860611545"
+        ],
+        "g": "1/5",
+        "gap": [
+          "3.97487026658",
+          "3.97487026664"
+        ],
+        "ground": [
+          "2.97373584881",
+          "2.97373584884"
+        ],
+        "one_tension_floor": "3/50",
+        "retained_modes": [
+          90,
+          90
+        ]
+      },
+      {
+        "a": "1",
+        "first": [
+          "6.98717858707",
+          "6.98717858710"
+        ],
+        "g": "1/10",
+        "gap": [
+          "3.99374196734",
+          "3.99374196740"
+        ],
+        "ground": [
+          "2.99343661970",
+          "2.99343661973"
+        ],
+        "one_tension_floor": "3/200",
+        "retained_modes": [
+          180,
+          180
+        ]
+      },
+      {
+        "a": "1",
+        "first": [
+          "6.99679631916",
+          "6.99679631919"
+        ],
+        "g": "1/20",
+        "gap": [
+          "3.99843699910",
+          "3.99843699916"
+        ],
+        "ground": [
+          "2.99835932003",
+          "2.99835932006"
+        ],
+        "one_tension_floor": "3/800",
+        "retained_modes": [
+          720,
+          720
+        ]
+      },
+      {
+        "a": "1",
+        "first": [
+          "5.60233546760",
+          "5.60233546763"
+        ],
+        "g": "1",
+        "gap": [
+          "3.26909918549",
+          "3.26909918555"
+        ],
+        "ground": [
+          "2.33323628208",
+          "2.33323628211"
+        ],
+        "one_tension_floor": "3/2",
+        "retained_modes": [
+          18,
+          18
+        ]
+      }
+    ],
+    "scope": "one open SU(2) plaquette, all character levels"
+  },
+  "status": "PASS_WITHIN_DECLARED_SCOPE",
+  "vault": {
+    "V0": "tryx",
+    "final": "V9",
+    "matched_outputs": 9,
+    "parent": "YM-N-1.7",
+    "recovered": [
+      "finite_coupling",
+      "ordered_folds",
+      "spectral",
+      "spacetime",
+      "lyrics",
+      "short_distance",
+      "finite_coverage",
+      "pizza",
+      "adversarial"
+    ],
+    "rejected": [
+      "reversed order",
+      "duplicate address",
+      "missing body",
+      "lost final stage"
+    ],
+    "status": "PASS"
+  },
+  "version": "YM-N-1.8"
+}

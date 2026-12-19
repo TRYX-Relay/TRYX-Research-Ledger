@@ -37,7 +37,7 @@ async function refreshCatalog() {
             path.split('/').some(part => !part || part === '.' || part === '..')))
           throw new Error('Invalid publication path');
         const anchor = document.createElement('a');
-        anchor.href = path === null ? repo + (entry.repo === 'TRYX-Research-Ledger' ? '/tree/main/one-tension' : '') : repo + '/blob/main/' + path;
+        anchor.href = path === null ? repo + (entry.repo === 'TRYX-Research-Ledger' ? '/tree/main/extended-duration-fields' : '') : repo + '/blob/main/' + path;
         anchor.textContent = label;
         nav.append(anchor);
       }
