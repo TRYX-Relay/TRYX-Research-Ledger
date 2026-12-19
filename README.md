@@ -10,10 +10,18 @@
 | [Prime Crease](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic/blob/main/paper/PAPER.pdf) | [Mathic](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic/blob/main/mathic/MATHIC_READER.pdf) | [Lean](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic/blob/main/lean/PrimeCrease.lean) | [Record](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic/blob/main/LEAN_VERIFICATION_CURRENT.md) | [Repository](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic) |
 | [Extended Duration Fields](https://github.com/TRYX-Relay/TRYX-Research-Ledger/blob/main/extended-duration-fields/Extended_Duration_Fields_Preprint_v1.pdf) | [Mathic](https://github.com/TRYX-Relay/TRYX-Research-Ledger/blob/main/extended-duration-fields/One_Tension_v1_9/One_Tension_Mathic_v1_9.md) | [Lean](https://github.com/TRYX-Relay/TRYX-Research-Ledger/blob/main/extended-duration-fields/One_Tension_v1_9/One_Tension_v1_9.lean) | [Record](https://github.com/TRYX-Relay/TRYX-Research-Ledger/blob/main/extended-duration-fields/One_Tension_v1_9/One_Tension_Receipt_v1_9.json) | [Review package and YM6b](https://github.com/TRYX-Relay/TRYX-Research-Ledger/tree/main/extended-duration-fields) |
 
-[Private research · GitHub sign-in](https://github.com/TRYX-Relay/TRYX-MATHIC/blob/main/YANG_MILLS.md) · [Search the research archive · team sign-in](https://tryx-research-ledger.netlify.app/archive.html)
+### Yang–Mills review
 
-Edit the public catalog in [papers.json](papers.json). Run `python3 build.py` to render the static site. The build checks the five required collections and restricts the output directory to the reading page, public catalog and catalog reader.
+[Review package](https://github.com/TRYX-Relay/TRYX-Research-Ledger/tree/main/extended-duration-fields) · [Download YM6b 2.15](https://github.com/TRYX-Relay/TRYX-Research-Ledger/raw/refs/heads/main/extended-duration-fields/YM6b_2_15.html) · [Verification report](https://github.com/TRYX-Relay/TRYX-Research-Ledger/blob/main/extended-duration-fields/FINAL_AUDIT_v1_9.md)
 
-[Current machine-readable catalog](papers.json) · [Team-only Netlify mirror](https://tryx-research-ledger.netlify.app/)
+See the preprint’s result summary on pages 27–28 and the MATHIC’s Section 6 for the scope of the claims.
 
-The updated Netlify reader refreshes the five publication entries from the public GitHub catalog on each visit. If the catalog is unavailable or incomplete, the page labels and retains its deployed snapshot. The team register presents the GitHub archive with delisted entries excluded at record level.
+### Ledger access
+
+[Public catalog](papers.json) · [Team register](https://tryx-research-ledger.netlify.app/archive.html) · [Private research handoff](https://github.com/TRYX-Relay/TRYX-MATHIC/blob/main/YANG_MILLS.md)
+
+<details><summary>Maintaining the catalog</summary>
+
+Edit `papers.json` and update the table above together. Run `python3 verify.py` to build the reader, compare both indexes and check public links. The team reader uses the latest GitHub catalog with a deployed snapshot as fallback.
+
+</details>

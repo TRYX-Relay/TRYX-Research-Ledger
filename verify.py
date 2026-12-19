@@ -32,10 +32,10 @@ for entry in PAPERS:
             raise ValueError('Missing from HTML or GitHub index: ' + url)
         if label == 'Source and verification':
             continue
-        raw = url.replace('github.com/', 'raw.githubusercontent.com/', 1).replace('/blob/main/', '/main/', 1)
+        raw = url.replace('/raw/refs/heads/main/', '/main/').replace('github.com/', 'raw.githubusercontent.com/', 1).replace('/blob/main/', '/main/', 1)
         request = Request(raw, headers={'Range': 'bytes=0-255', 'User-Agent': 'TRYX-Research-Ledger'})
         with urlopen(request, timeout=25) as response:
             prefix = response.read(256)
             if not prefix or (label == 'Paper PDF' and not prefix.startswith(b'%PDF-')):
                 raise ValueError('Invalid publication response: ' + url)
-print('Verified four public papers, four Mathics, and both navigation indexes.')
+print(f'Verified {len(PAPERS)} public papers, {len(PAPERS)} Mathics and both navigation indexes.')

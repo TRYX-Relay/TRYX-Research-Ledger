@@ -39,6 +39,12 @@ async function refreshCatalog() {
         const anchor = document.createElement('a');
         anchor.href = path === null ? repo + (entry.repo === 'TRYX-Research-Ledger' ? '/tree/main/extended-duration-fields' : '') : repo + '/blob/main/' + path;
         anchor.textContent = label;
+        if (path === null && entry.repo === 'TRYX-Research-Ledger') {
+          const tool = document.createElement('a');
+          tool.href = repo + '/raw/refs/heads/main/extended-duration-fields/YM6b_2_15.html';
+          tool.textContent = 'Download YM6b 2.15';
+          nav.append(tool);
+        }
         nav.append(anchor);
       }
       article.append(subject, title, nav);
