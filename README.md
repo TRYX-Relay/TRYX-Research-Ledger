@@ -36,3 +36,7 @@ Use the pinned toolchain and manifest. Run `lake build`; then run the full
 Palomar workflow on this exact commit. Challenge placeholders are intentional;
 Solution contains no placeholder. The original publication main branch is
 unchanged.
+
+## License
+
+[CC BY-NC 4.0](LICENSE) applies within the scope stated in [RIGHTS_AND_ATTRIBUTION.md](RIGHTS_AND_ATTRIBUTION.md), including the author-approved extension to this submission's Lean source and associated files only. Third-party dependencies retain their own licenses.
