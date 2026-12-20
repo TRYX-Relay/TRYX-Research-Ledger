@@ -1,27 +1,38 @@
-# TRYX Research Ledger
+# Extended Duration Fields — One Tension v1.9 — Palomar submission successor
 
-## Public papers
+Virgil Lee Gattenby · Original publication and verification: December 18, 2026.
 
-| Paper | Mathic | Lean | Verification | Source |
-|---|---|---|---|---|
-| [Problem No Problem](https://github.com/TRYX-Relay/TRYX-PNP-MATHIC/blob/main/publications/pnp-mathic/editions/20260918T220300Z/Problem_No_Problem_Paginated.pdf) | [Mathic](https://github.com/TRYX-Relay/TRYX-PNP-MATHIC/blob/main/charts/pnp/TRYX.PNP.LOCAL.CLOSURE.MATHIC.SCORE.LYRIC.SUCCESSOR.260905.LOCKED.html) | [Lean](https://github.com/TRYX-Relay/TRYX-PNP-MATHIC/blob/main/verification/tryx-lean/README.md) | [Record](https://github.com/TRYX-Relay/TRYX-PNP-MATHIC/blob/main/submission/VERIFICATION.md) | [Repository](https://github.com/TRYX-Relay/TRYX-PNP-MATHIC) |
-| [Navier–Stokes: A Nonexplosive Alternative](https://github.com/TRYX-Relay/TRYX-Navier-Stokes-Mathic/blob/main/publications/ns-anea/locked-1_1/NS_ANEA_LOCKED.pdf) | [Mathic](https://github.com/TRYX-Relay/TRYX-Navier-Stokes-Mathic/blob/main/review/Mathic/Navier_Stokes_Mathic_v7_2.PAPER_SYNC.LOCKED.md) | [Lean](https://github.com/TRYX-Relay/TRYX-Navier-Stokes-Mathic/blob/main/verification/ns-mathic-v72/NavierStokesMathicV72.lean) | [Record](https://github.com/TRYX-Relay/TRYX-Navier-Stokes-Mathic/blob/main/review/TRYX.NS.MATHIC.V7_2.LEAN.KERNEL.RECEIPT.260913.md) | [Repository](https://github.com/TRYX-Relay/TRYX-Navier-Stokes-Mathic) |
-| [Snowman Conjecture](https://github.com/TRYX-Relay/TRYX-Collatz-Mathic/blob/main/Collatz_Snowman_Conjecture_Paper.pdf) | [Mathic](https://github.com/TRYX-Relay/TRYX-Collatz-Mathic/blob/main/Collatz_MATHIC.html) | [Lean](https://github.com/TRYX-Relay/TRYX-Collatz-Mathic/blob/main/Lean/TryxProof.lean) | [Record](https://github.com/TRYX-Relay/TRYX-Collatz-Mathic/blob/main/publications/collatz-paper/publication-9.24/verification-evidence.json) | [Repository](https://github.com/TRYX-Relay/TRYX-Collatz-Mathic) |
-| [Prime Crease](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic/blob/main/paper/PAPER.pdf) | [Mathic](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic/blob/main/mathic/MATHIC_READER.pdf) | [Lean](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic/blob/main/lean/PrimeCrease.lean) | [Record](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic/blob/main/LEAN_VERIFICATION_CURRENT.md) | [Repository](https://github.com/TRYX-Relay/TRYX-Riemann-Mathic) |
-| [Extended Duration Fields](https://github.com/TRYX-Relay/TRYX-Research-Ledger/blob/main/extended-duration-fields/Extended_Duration_Fields_Preprint_v2.pdf) | [Mathic](https://github.com/TRYX-Relay/TRYX-Research-Ledger/blob/main/extended-duration-fields/One_Tension_v1_9/One_Tension_Reader_v2.md) | [Lean](https://github.com/TRYX-Relay/TRYX-Research-Ledger/blob/main/extended-duration-fields/One_Tension_v1_9/One_Tension_v1_9.lean) | [Record](https://github.com/TRYX-Relay/TRYX-Research-Ledger/blob/main/extended-duration-fields/One_Tension_v1_9/One_Tension_Receipt_v1_9.json) | [Review package and YM6b](https://github.com/TRYX-Relay/TRYX-Research-Ledger/tree/main/extended-duration-fields) |
+This submission branch preserves the 34 original Lean proof declarations in
+Solution.lean. The seven selected statements are the finite signed-amplitude
+shift, the infinite-sequence cutting inequality, variational certificate spacing,
+level spacing, first gap, matching certificate identification and the
+single-square coefficient specialization. The Challenge states these and the
+supporting definitions. The original public source is pinned at
+[9f721d976cbe1a952d2b5dcc83b0b4daa154dd7a](https://github.com/TRYX-Relay/TRYX-Research-Ledger/blob/9f721d976cbe1a952d2b5dcc83b0b4daa154dd7a/extended-duration-fields/One_Tension_v1_9/One_Tension_v1_9.lean).
+The original receipt and preprint v2 are included unchanged. The date of the
+source proof remains December 18. This is a toolchain and packaging successor.
 
-### Yang–Mills review
+## Mathematical statement
 
-[Review package](https://github.com/TRYX-Relay/TRYX-Research-Ledger/tree/main/extended-duration-fields) · [Download YM6b 2.15](https://github.com/TRYX-Relay/TRYX-Research-Ledger/raw/refs/heads/main/extended-duration-fields/YM6b_2_15_Preprint_v2.html) · [Verification report](https://github.com/TRYX-Relay/TRYX-Research-Ledger/blob/main/extended-duration-fields/FINAL_AUDIT_v1_9.md)
+For complex half-line sequences with summable squared norm, weighted electric
+term and difference term, define the form with coefficients d,t; the
+Casimir weight is n(n+2). The level is the supremum of lower bounds obtained
+by annihilating j linear tests. When d,t are nonnegative, the level at j+k is
+at least the level at j plus d k(k+2). For d positive, the first two levels
+are separated by at least 3d. Matching lower and upper variational certificates
+identify the level. The proof uses finite-codimension linear tests, tail
+restriction, the preserved boundary term, and positivity of mass.
 
-Preprint v2 establishes a lower bound for every ordered level spacing on one open SU(2) square. Pages 25–28 give the coupled-lattice estimates. Section 6 of the MATHIC connects each result to its evidence.
+The paper supplies the analytic Hamiltonian identification and physical
+interpretation; these Lean statements do not construct the interacting
+four-dimensional Yang–Mills continuum or prove its physical mass gap. The
+original receipt's 34 declarations passed under Lean 4.34.0-rc2. That historical
+receipt does not certify this port to Lean 4.37.0; fresh full preflight is required.
+No novelty, peer review, or registration is claimed.
 
-### Ledger access
+## Reproduction
 
-[Public catalog](papers.json) · [Team register](https://tryx-research-ledger.netlify.app/archive.html) · [Private research handoff](https://github.com/TRYX-Relay/TRYX-MATHIC/blob/main/YANG_MILLS.md)
-
-<details><summary>Maintaining the catalog</summary>
-
-Edit `papers.json` and update the table above together. Run `python3 verify.py` to build the reader, compare both indexes and check public links. The team reader uses the latest GitHub catalog with a deployed snapshot as fallback.
-
-</details>
+Use the pinned toolchain and manifest. Run `lake build`; then run the full
+Palomar workflow on this exact commit. Challenge placeholders are intentional;
+Solution contains no placeholder. The original publication main branch is
+unchanged.

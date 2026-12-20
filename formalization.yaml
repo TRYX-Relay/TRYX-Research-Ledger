@@ -1,0 +1,67 @@
+version: "v0.4"
+project:
+  name: "Extended Duration Fields: variational spacing for the half-line Casimir form"
+  description: >-
+    For complex half-line sequences, consider the quadratic form with electric
+    weight n(n+2), nearest-neighbor differences, and a zero boundary at the left
+    endpoint. The formalization proves a tail-cut inequality and a spacing bound
+    for variational levels defined by linear-test lower certificates. For
+    nonnegative d and t, the level at j+k exceeds the level at j by at least
+    d*k*(k+2); when d is positive the first gap is at least 3*d. The proof also
+    gives matching upper/lower certificate identification and substitutes the
+    one-square coefficients. It does not formalize the full operator
+    identification or establish the interacting four-dimensional quantum field
+    or continuum Yang–Mills mass gap.
+  authors: ["Virgil Lee Gattenby"]
+  responsible_maintainers: ["Virgil Lee Gattenby"]
+  license: "CC-BY-NC-4.0"
+sources:
+  - title: "Extended Duration Fields, Preprint v2"
+    authors: ["Virgil Lee Gattenby"]
+    id: "https://github.com/TRYX-Relay/TRYX-Research-Ledger/blob/9f721d976cbe1a952d2b5dcc83b0b4daa154dd7a/extended-duration-fields/Extended_Duration_Fields_Preprint_v2.pdf"
+    type: "article"
+    location: "Single-square variational spacing and One Tension v1.9 companion"
+    relationship: "formalizes"
+    author_endorsement: "participated"
+    note: "Original proof and companion verification dated 18 December 2026."
+classification:
+  arxiv: ["math-ph", "math.SP"]
+  msc2020: ["81T13", "47B36", "47A75"]
+status:
+  scope: "Finite amplitude shifts and variational spacing for a complex half-line quadratic form."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "OneTension.actualShift"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "OneTension.Analytic.cutForm"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "OneTension.Analytic.spectralSpacing"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "OneTension.Analytic.levelSpacing"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "OneTension.Analytic.firstGap"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "OneTension.Analytic.identify"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "OneTension.Analytic.oneSquare"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      framework: "ChatGPT"
+      tool_setup: "Author-directed AI-assisted development, Lean verification and compatibility packaging."
+  notes: "The published receipt records 34 declarations on Lean 4.34.0-rc2. The module-system and toolchain successor requires new mechanical verification."
+fidelity:
+  divergences: "The original Lean source proves variational levels as defined; analytical Hamiltonian identification and the interacting continuum construction are not formalized. No full Clay solution asserted."
+review:
+  status: "agent-reviewed"
+  notes: "Historical source receipt and current source inspected; port not yet compiled. No independent peer review claimed."

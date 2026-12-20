@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "OneTension.actualShift",
+    "OneTension.Analytic.cutForm",
+    "OneTension.Analytic.spectralSpacing",
+    "OneTension.Analytic.levelSpacing",
+    "OneTension.Analytic.firstGap",
+    "OneTension.Analytic.identify",
+    "OneTension.Analytic.oneSquare"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
